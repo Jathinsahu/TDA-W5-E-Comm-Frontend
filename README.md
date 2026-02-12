@@ -1,4 +1,4 @@
-# Advanced E-Commerce Frontend
+# E-Commerce Frontend Demonstration
 
 A sophisticated, production-ready e-commerce frontend application built with React, featuring modern web development practices and enterprise-level architecture.
 
